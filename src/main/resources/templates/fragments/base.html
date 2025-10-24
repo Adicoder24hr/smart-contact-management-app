@@ -1,0 +1,9 @@
+<div th:fragment="parent(content)">
+    <h2>this is parent fragment</h2>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Possimus, expedita?</p>
+    <div th:replace="${content}"></div>
+</div>
+
+<div th:fragment="testing_fragment(content)">
+    <div th:replace="${content}"></div>
+</div>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" th:href="@{/css/output.css}">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+<body>
+    <main class="bg-gray-200 p-4 w-1/2 mx-auto mt-4">
+        <p class="font-semibold text-lg text-red-500 bg-amber-500">this is home page!</p>
+        <p class="text-2xl hover:text-white hover:bg-black">hii there i am <span th:text="${myname}" class="text-3xl font-bold"> </span></p>
+        <p class="font-semibold text-xl">Github Repo Link: <a th:href="${githubrepo}" th:text="${githubrepo}" class="text-gray-700 font-medium text-lg"></a></p>
+        <p class="font-semibold text-xl">youtube link: <a th:href="${youtube}" th:text="youtube" class="text-gray-700 font-medium text-lg"></a></p>
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</body>
+</html>
